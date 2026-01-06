@@ -1,1 +1,1 @@
-# brand-dashboard
+# StyleZen Brand Dashboard
